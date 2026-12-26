@@ -5,7 +5,7 @@ export function Footer() {
         <p className="site-footer-line site-footer-copy">© 2026 NeuroLab</p>
         <p className="site-footer-line">
           Found a bug or want to suggest a lesson?{' '}
-          <a href="mailto:asrinryan@gmail.com" className="site-footer-link">
+          <a href="mailto:asrinryandev@gmail.com" className="site-footer-link">
             Email
           </a>
         </p>
@@ -15,7 +15,7 @@ export function Footer() {
             ·
           </span>
           <a
-            href="YOUR_GITHUB"
+            href="https://github.com/asrinryan0051"
             target="_blank"
             rel="noreferrer"
             className="site-footer-link"
@@ -26,7 +26,7 @@ export function Footer() {
             ·
           </span>
           <a
-            href="YOUR_LINKEDIN"
+            href="https://www.linkedin.com/in/asrin-ryan-c-845598354/"
             target="_blank"
             rel="noreferrer"
             className="site-footer-link"
