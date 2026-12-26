@@ -7,12 +7,13 @@ import { HomeScreen } from './components/HomeScreen';
 import { LessonScreen } from './components/LessonScreen';
 import { PlaceholderLesson } from './components/PlaceholderLesson';
 import { SearchModal } from './components/SearchModal';
+import { NeuralFoundations } from './components/NeuralFoundations';
 import { ALL_LESSONS, CHAPTER_BY_ID, LESSON_BY_ID } from './data/courseCatalog';
 import { getLessonModule } from './data/lessonRegistry';
 import { loadBetaSeen, saveBetaSeen } from './state/storage';
 import { useCourseState } from './state/useCourseState';
 
-type AppView = 'home' | 'chapters' | 'lesson';
+type AppView = 'home' | 'chapters' | 'lesson' | 'foundations';
 
 export default function App() {
   const {
@@ -92,6 +93,7 @@ export default function App() {
           passedCount={passedCount}
           onStartOrContinue={handleStartOrContinue}
           onBrowseChapters={() => setView('chapters')}
+          onOpenFoundations={() => setView('foundations')}
         />
       )}
 
@@ -104,6 +106,8 @@ export default function App() {
           onGoHome={() => setView('home')}
         />
       )}
+
+      {view === 'foundations' && <NeuralFoundations onBack={() => setView('home')} />}
 
       {view === 'lesson' &&
         (lessonModule ? (

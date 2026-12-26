@@ -8,6 +8,7 @@ interface HomeScreenProps {
   passedCount: number;
   onStartOrContinue: () => void;
   onBrowseChapters: () => void;
+  onOpenFoundations: () => void;
 }
 
 const HOW_IT_WORKS = [
@@ -52,6 +53,7 @@ export function HomeScreen({
   passedCount,
   onStartOrContinue,
   onBrowseChapters,
+  onOpenFoundations,
 }: HomeScreenProps) {
   const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(0);
 
@@ -86,6 +88,9 @@ export function HomeScreen({
                 onClick={onBrowseChapters}
               >
                 Browse chapters
+              </button>
+              <button type="button" className="nav-btn home-btn-outline" onClick={onOpenFoundations}>
+                Neural Foundations
               </button>
             </div>
 
