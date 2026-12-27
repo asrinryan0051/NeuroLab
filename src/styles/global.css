@@ -1976,6 +1976,63 @@ select:focus-visible {
   color: var(--ink-secondary);
 }
 
+/* Homepage learning experience cards */
+.learning-feature-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+.learning-feature-card {
+  min-width: 0;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--bg-elevated);
+  box-shadow: var(--shadow-sm);
+  transition: border-color 180ms ease, transform 180ms ease, box-shadow 180ms ease;
+}
+
+.learning-feature-card:hover {
+  border-color: var(--accent-border);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.learning-feature-top {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.learning-feature-icon {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  color: var(--accent-strong);
+  border: 1px solid var(--accent-border);
+  border-radius: 12px;
+  background: var(--accent-soft);
+}
+
+[data-theme='dark'] .learning-feature-icon {
+  color: var(--accent);
+}
+
+.learning-feature-card .how-card-title {
+  font-size: 16px;
+}
+
+.learning-feature-card .how-card-text {
+  font-size: 13px;
+}
+
 /* FAQ Accordion */
 .home-faq-section {
   max-width: 780px;
@@ -2307,6 +2364,11 @@ select:focus-visible {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 14px;
   }
+
+  .learning-feature-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
 }
 
 @media (min-width: 960px) {
@@ -2318,6 +2380,12 @@ select:focus-visible {
   .chapters-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 16px;
+  }
+}
+
+@media (min-width: 1100px) {
+  .learning-feature-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
 .nf-rate-grid { width:100%; flex-direction:row; align-items:start; gap:12px; }.nf-rate-grid section { flex:1; min-width:0; }.nf-rate-grid b { font-size:10px; color:var(--ink-secondary); }.nf-rate-grid svg { width:100%; }.nf-rate-line { stroke:var(--amber); stroke-width:1.5; stroke-dasharray:3 3; }.nf-heatmap i { display:grid; place-items:center; color:var(--ink); font:8px var(--font-mono); }
