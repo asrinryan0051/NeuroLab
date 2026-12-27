@@ -24,6 +24,8 @@
 .nf-crumb { color:var(--ink-muted); letter-spacing:.04em; text-transform:none; }
 .nf-crumb span { padding:0 5px; color:var(--accent); }
 .nf-lesson h2 { font-size:clamp(27px,4vw,38px); margin:12px 0 8px; letter-spacing:-.035em; }
+.nf-title-row { display:flex; align-items:center; gap:10px; }
+.nf-title-row h2 { margin:12px 0 8px; }
 .nf-definition { font-size:18px; line-height:1.5; color:var(--ink-secondary); margin:0 0 26px; }
 .nf-section h3,.nf-two-col h3 { font-size:14px; margin:0 0 5px; }
 .nf-section p,.nf-two-col p { margin:0; color:var(--ink-secondary); }
